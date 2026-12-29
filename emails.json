@@ -1,0 +1,77 @@
+[
+  {
+    "id": "096b62d6",
+    "sender": "alex.mercer@phishguard.internal",
+    "to": [
+      "soc-alerts@phishguard.internal"
+    ],
+    "subject": "Account suspended",
+    "body": "Your account has been suspended. Click http://secure-login.example.com to verify your password now or lose access!",
+    "date": "Dec 29, 2026, 08:47 PM",
+    "status": "phishing",
+    "category": "Unknown",
+    "time_ms": 847.62,
+    "safety_model": "safety_model.joblib",
+    "category_model": "category_model.joblib"
+  },
+  {
+    "id": "b745226e",
+    "sender": "alex.mercer@phishguard.internal",
+    "to": [
+      "soc-alerts@phishguard.internal"
+    ],
+    "subject": "Your verification code",
+    "body": "Your verification code is 482913. Use it to finish signing in. The code expires in ten minutes. Do not share it with anyone.",
+    "date": "Dec 29, 2026, 08:47 PM",
+    "status": "safe",
+    "category": "Verify Code",
+    "time_ms": 861.75,
+    "safety_model": "safety_model.joblib",
+    "category_model": "category_model.joblib"
+  },
+  {
+    "id": "b4368ebd",
+    "sender": "alex.mercer@phishguard.internal",
+    "to": [
+      "soc-alerts@phishguard.internal"
+    ],
+    "subject": "You have a new follower",
+    "body": "You have a new follower! Omar started following you and commented on your latest video. Open the app to see the post and reply to the comment.",
+    "date": "Dec 29, 2026, 08:47 PM",
+    "status": "safe",
+    "category": "Social Media",
+    "time_ms": 853.84,
+    "safety_model": "safety_model.joblib",
+    "category_model": "category_model.joblib"
+  },
+  {
+    "id": "857f981e",
+    "sender": "alex.mercer@phishguard.internal",
+    "to": [
+      "soc-alerts@phishguard.internal"
+    ],
+    "subject": "Weekend sale ends today",
+    "body": "Weekend sale! Get 90% off all brands. Shop now and enter your credit card details at http://mega-deal.example.com today!",
+    "date": "Dec 29, 2026, 08:47 PM",
+    "status": "phishing",
+    "category": "Promotions",
+    "time_ms": 550.35,
+    "safety_model": "safety_model.joblib",
+    "category_model": "category_model.joblib"
+  },
+  {
+    "id": "aa8b990f",
+    "sender": "alex.mercer@phishguard.internal",
+    "to": [
+      "soc-alerts@phishguard.internal"
+    ],
+    "subject": "Community forum: new reply",
+    "body": "Hi all, a new reply was posted in the discussion thread you follow on the community forum. A member answered your question about Python installation. View the topic and join the conversation with other members.",
+    "date": "Dec 29, 2026, 08:47 PM",
+    "status": "safe",
+    "category": "Forum",
+    "time_ms": 836.8,
+    "safety_model": "safety_model.joblib",
+    "category_model": "category_model.joblib"
+  }
+]
